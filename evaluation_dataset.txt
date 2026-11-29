@@ -1,0 +1,39 @@
+# NASA RAG evaluation set
+# One block per question. Fields: Question, Category, Mission (apollo_11 | apollo_13 | challenger | all), Expected answer.
+# Loaded by batch_evaluate.py (python batch_evaluate.py --dataset evaluation_dataset.txt).
+# Expected answers state the main facts a correct answer should contain; they are used for BLEU/ROUGE.
+
+Question: What problem did Apollo 13 encounter, and what caused it?
+Category: emergency
+Mission: apollo_13
+Expected answer: About 56 hours into the mission, oxygen tank number 2 in the service module failed and ruptured, damaging the service module and causing the loss of oxygen and electrical power from the fuel cells. The crew reported "Houston, we've had a problem" and the lunar landing was abandoned.
+
+Question: How did the Apollo 13 crew survive after the oxygen tank failure?
+Category: emergency
+Mission: apollo_13
+Expected answer: The crew powered down the command module and used the lunar module Aquarius as a lifeboat for power, oxygen and propulsion, swung around the Moon on a free-return path, improvised a carbon dioxide scrubber adapter, and re-entered in the command module Odyssey to splash down safely in the Pacific.
+
+Question: Who were the crew members of Apollo 11 and what were their roles?
+Category: crew
+Mission: apollo_11
+Expected answer: Neil Armstrong was the commander, Edwin "Buzz" Aldrin was the lunar module pilot, and Michael Collins was the command module pilot who stayed in lunar orbit in Columbia while Armstrong and Aldrin landed in the lunar module Eagle.
+
+Question: What happened during the Apollo 11 lunar landing descent?
+Category: technical
+Mission: apollo_11
+Expected answer: During powered descent the lunar module Eagle's guidance computer raised program alarms 1202 and 1201, which Mission Control judged safe to continue. Armstrong took manual control to fly past a boulder field and landed at Tranquility Base on July 20, 1969, reporting "The Eagle has landed".
+
+Question: When was the Apollo 11 landing and the first step on the Moon?
+Category: timeline
+Mission: apollo_11
+Expected answer: The lunar module landed on July 20, 1969 at about 20:17 UTC, and Neil Armstrong stepped onto the surface about six and a half hours later, followed by Buzz Aldrin.
+
+Question: What happened during the Challenger STS-51L launch?
+Category: disaster analysis
+Mission: challenger
+Expected answer: Challenger launched on January 28, 1986 and broke apart about 73 seconds after liftoff. The mission audio shows normal calls such as "go at throttle up" before contact was lost and the flight controllers reported an obvious major malfunction. All seven crew members were lost.
+
+Question: Give an overview of the three missions in the archive.
+Category: overview
+Mission: all
+Expected answer: Apollo 11 (July 1969) made the first crewed Moon landing. Apollo 13 (April 1970) aborted its landing after an oxygen tank failure and returned its crew safely. Challenger STS-51L (January 1986) was lost shortly after launch, killing its seven crew members.

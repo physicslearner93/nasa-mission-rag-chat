@@ -1,0 +1,177 @@
+{
+  "summary": {
+    "bleu_score": {
+      "mean": 0.036,
+      "min": 0.0043,
+      "max": 0.1225,
+      "n": 7
+    },
+    "faithfulness": {
+      "mean": 0.9309,
+      "min": 0.5833,
+      "max": 1.0,
+      "n": 7
+    },
+    "response_relevancy": {
+      "mean": 0.5858,
+      "min": 0.0,
+      "max": 1.0,
+      "n": 7
+    },
+    "rouge_score": {
+      "mean": 0.1445,
+      "min": 0.0639,
+      "max": 0.2895,
+      "n": 7
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "emergency",
+      "mission_filter": "apollo_13",
+      "question": "What problem did Apollo 13 encounter, and what caused it?",
+      "expected_answer": "About 56 hours into the mission, oxygen tank number 2 in the service module failed and ruptured, damaging the service module and causing the loss of oxygen and electrical power from the fuel cells. The crew reported \"Houston, we've had a problem\" and the lunar landing was abandoned.",
+      "answer": "Apollo 13 encountered a critical problem involving the rupture of a burst disk in a supercritical helium tank. The burst disk ruptured at about 180 hours into the mission when the pressure in the tank reached approximately 1937 pounds per square inch. The burst disk is designed to rupture at a certain pressure to prevent the tank from exceeding its structural limits. Although the rupture prevented a more dangerous overpressure situation, it resulted in the loss of the ability to resupply pressure to the tanks, which was a significant issue for the mission. This event was part of the sequence of failures that led to the fuel cells \"giving up the ghost,\" meaning they stopped functioning, which severely impacted the spacecraft's power and life support systems [Source 1].\n\nIn summary, the problem was the rupture of the burst disk in the helium tank due to high pressure, which contributed to the failure of the fuel cells and the subsequent critical situation on Apollo 13 [Source 1].",
+      "sources": [
+        "apollo_13/AS13_PAO_textract_full_text#1189",
+        "apollo_13/AS13_PAO_textract_full_text#1260",
+        "apollo_13/AS13_PAO_textract_full_text#365",
+        "apollo_13/AS13_PAO_textract_full_text#295",
+        "apollo_13/AS13_PAO_textract_full_text#97"
+      ],
+      "scores": {
+        "response_relevancy": 0.8603,
+        "faithfulness": 0.5833,
+        "bleu_score": 0.0336,
+        "rouge_score": 0.1759
+      }
+    },
+    {
+      "id": 2,
+      "category": "emergency",
+      "mission_filter": "apollo_13",
+      "question": "How did the Apollo 13 crew survive after the oxygen tank failure?",
+      "expected_answer": "The crew powered down the command module and used the lunar module Aquarius as a lifeboat for power, oxygen and propulsion, swung around the Moon on a free-return path, improvised a carbon dioxide scrubber adapter, and re-entered in the command module Odyssey to splash down safely in the Pacific.",
+      "answer": "The Apollo 13 crew survived after the oxygen tank failure by using the lunar module (LM) as a \"lifeboat.\" After the oxygen tank in the service module was compromised, the crew powered down the command module (CSM) to conserve its limited electrical power and transferred to the lunar module, which still had oxygen and power supplies available. The tunnel between the command module and lunar module was kept open so they shared a common atmosphere, allowing the crew to breathe the lunar module's oxygen supply [Source 3].\n\nThe lunar module's descent propulsion system was planned to be used for the transearth injection burn to return the spacecraft to Earth, replacing the normal service module engine burn that could no longer be performed safely [Source 3]. The lunar module had about 50.6 pounds of oxygen and 300 pounds of water on board, which were critical consumables for life support during the return trip [Source 2].\n\nAdditionally, the command module's search tank was charged with oxygen for entry, to be used later when the crew re-entered the command module for Earth atmospheric entry [Source 3]. The crew and mission control also carefully managed consumables such as electrical power and water used for cooling electronic systems to maximize their duration [Source 2].\n\nIn summary, survival was ensured by:\n- Using the lunar module as a lifeboat with its oxygen and power supplies.\n- Keeping the tunnel open between the LM and CSM to share atmosphere.\n- Conserving command module power by powering it down.\n- Planning to use the LM descent engine for transearth injection.\n- Charging the command module search tank with oxygen for re-entry [Sources 2, 3].\n\nThis strategy allowed the crew to safely return despite the failure of the service module oxygen tank.",
+      "sources": [
+        "apollo_13/AS13_PAO_textract_full_text#1260",
+        "apollo_13/AS13_PAO_textract_full_text#561",
+        "apollo_13/AS13_PAO_textract_full_text#439",
+        "apollo_13/AS13_PAO_textract_full_text#368",
+        "apollo_13/AS13_PAO_textract_full_text#422"
+      ],
+      "scores": {
+        "response_relevancy": 1.0,
+        "faithfulness": 1.0,
+        "bleu_score": 0.1225,
+        "rouge_score": 0.1507
+      }
+    },
+    {
+      "id": 3,
+      "category": "crew",
+      "mission_filter": "apollo_11",
+      "question": "Who were the crew members of Apollo 11 and what were their roles?",
+      "expected_answer": "Neil Armstrong was the commander, Edwin \"Buzz\" Aldrin was the lunar module pilot, and Michael Collins was the command module pilot who stayed in lunar orbit in Columbia while Armstrong and Aldrin landed in the lunar module Eagle.",
+      "answer": "The crew members of Apollo 11 and their roles were:\n\n- Neil A. Armstrong, Commander\n- Michael Collins, Command Module Pilot\n- Edwin E. Aldrin, Jr., Lunar Module Pilot\n\nThis information is stated in the Apollo 11 mission summary [Source 1].",
+      "sources": [
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#8",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#14",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#16",
+        "apollo_11/a11transcript_pao_textract_full_text#576",
+        "apollo_11/a11transcript_pao_textract_full_text#1298"
+      ],
+      "scores": {
+        "response_relevancy": 1.0,
+        "faithfulness": 1.0,
+        "bleu_score": 0.0043,
+        "rouge_score": 0.2895
+      }
+    },
+    {
+      "id": 4,
+      "category": "technical",
+      "mission_filter": "apollo_11",
+      "question": "What happened during the Apollo 11 lunar landing descent?",
+      "expected_answer": "During powered descent the lunar module Eagle's guidance computer raised program alarms 1202 and 1201, which Mission Control judged safe to continue. Armstrong took manual control to fly past a boulder field and landed at Tranquility Base on July 20, 1969, reporting \"The Eagle has landed\".",
+      "answer": "During the Apollo 11 lunar landing descent, the following key events and procedures took place:\n\n1. The lunar descent trajectory began with a descent orbit insertion maneuver that placed the spacecraft into a 60- by 8.2-mile orbit, with the pericynthion longitude approximately 260 miles uprange from the landing site. Powered descent was initiated at pericynthion and continued through landing. The trajectory was designed to optimize propellant usage, account for navigation uncertainties, landing radar performance, terrain uncertainties, and crew visibility restrictions. The onboard guidance system allowed the crew to redesign the trajectory as needed during the final approach to select a desirable landing location [Source 2].\n\n2. The crew manually maneuvered the lunar module during the final 2-1/2 minutes of descent to land approximately 1100 feet downrange from the nominal landing point. The spacecraft landed in the Sea of Tranquility at 102:45:40 ground elapsed time (g.e.t.) at coordinates latitude 0\u00b041'15\" N and longitude 23\u00b026' E [Source 5].\n\n3. Prior to descent, undocking from the command and service modules was accomplished on schedule. After inspection by the Command Module Pilot, a separation maneuver was performed, and the rendezvous radar and VHF ranging outputs were compared, showing agreement and indicating a 0.7-mile range. The inertial measurement unit was optically aligned for the first time, with gyro torquing angles within acceptable limits. Descent orbit insertion was performed on time approximately 8 minutes after loss of signal from the Manned Space Flight Network [Source 3].\n\n4. After landing, the crew performed a postlanding checkout of all lunar module systems, ate their first meal on the moon, and prepared for surface operations [Source 5].\n\nIn summary, the descent involved a carefully planned and executed powered descent trajectory with manual final maneuvering by the crew, successful undocking and alignment procedures, and a safe landing within the Sea of Tranquility, followed by system checkouts and preparation for lunar surface activities [Sources 2, 3, 5].",
+      "sources": [
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#98",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#99",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#106",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#15",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#10"
+      ],
+      "scores": {
+        "response_relevancy": 0.8471,
+        "faithfulness": 1.0,
+        "bleu_score": 0.0265,
+        "rouge_score": 0.0745
+      }
+    },
+    {
+      "id": 5,
+      "category": "timeline",
+      "mission_filter": "apollo_11",
+      "question": "When was the Apollo 11 landing and the first step on the Moon?",
+      "expected_answer": "The lunar module landed on July 20, 1969 at about 20:17 UTC, and Neil Armstrong stepped onto the surface about six and a half hours later, followed by Buzz Aldrin.",
+      "answer": "The retrieved documents do not provide the exact date and time of the Apollo 11 lunar landing or the moment of the first step on the Moon. They do confirm that the Apollo 11 mission launched on July 16, 1969, and that the mission's purpose was to land men on the lunar surface and return them safely to Earth [Source 1, Source 3, Source 4, Source 5]. However, specific details about the landing time and first step are not included in the provided excerpts.",
+      "sources": [
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#16",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#14",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#8",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#15",
+        "apollo_11/19900066485_textract_full_text#440"
+      ],
+      "scores": {
+        "response_relevancy": 0.0,
+        "faithfulness": 1.0,
+        "bleu_score": 0.0149,
+        "rouge_score": 0.1897
+      }
+    },
+    {
+      "id": 6,
+      "category": "disaster analysis",
+      "mission_filter": "challenger",
+      "question": "What happened during the Challenger STS-51L launch?",
+      "expected_answer": "Challenger launched on January 28, 1986 and broke apart about 73 seconds after liftoff. The mission audio shows normal calls such as \"go at throttle up\" before contact was lost and the flight controllers reported an obvious major malfunction. All seven crew members were lost.",
+      "answer": "The retrieved documents do not provide a detailed account of what specifically happened during the Challenger STS-51L launch itself. They include information about the countdown, weather holds, and preparations leading up to the launch, but do not describe the actual launch event or its outcome.\n\nKey points from the documents include:\n\n- The launch was scheduled with a nominal window opening at 9:37 a.m. Eastern and closing at 12:37 p.m. Eastern, with weather conditions initially looking good (scattered clouds, winds gusting up to 20 knots) [Source 1].\n\n- The countdown entered an extended hold at T-11 hours due to unacceptable weather at the originally planned launch time of 9:36 a.m. Saturday. The launch was postponed 24 hours after a final weather review on Saturday night [Source 2].\n\n- The rotating service structure was put back in place to protect the vehicle during inclement weather, and the count resumed Sunday evening. Monday's launch attempt was scrubbed due to strong gusting winds exceeding limits for emergency return to launch site (RTLS) landing at Kennedy Space Center [Source 2].\n\n- Shuttle fueling with liquid hydrogen and liquid oxygen was delayed but started at about 4 a.m. on the day of launch [Source 2].\n\n- The crew was preparing and boarding the orbiter, with final weather briefings and system checks continuing smoothly before launch [Source 5, Source 4].\n\nHowever, none of the provided transcripts describe the actual launch event or the tragic accident that occurred shortly after liftoff.\n\nTherefore, based on the retrieved documents, the detailed events of the Challenger STS-51L launch itself are not covered.",
+      "sources": [
+        "challenger/107-AAG_STS-51L_Mission_Audio_transcript#0",
+        "challenger/108-AAG_STS-51L_Mission_Audio_transcript#21",
+        "challenger/108-AAG_STS-51L_Mission_Audio_transcript#127",
+        "challenger/108-AAG_STS-51L_Mission_Audio_transcript#63",
+        "challenger/107-AAG_STS-51L_Mission_Audio_transcript#19"
+      ],
+      "scores": {
+        "response_relevancy": 0.0,
+        "faithfulness": 1.0,
+        "bleu_score": 0.0266,
+        "rouge_score": 0.0639
+      }
+    },
+    {
+      "id": 7,
+      "category": "overview",
+      "mission_filter": "all",
+      "question": "Give an overview of the three missions in the archive.",
+      "expected_answer": "Apollo 11 (July 1969) made the first crewed Moon landing. Apollo 13 (April 1970) aborted its landing after an oxygen tank failure and returned its crew safely. Challenger STS-51L (January 1986) was lost shortly after launch, killing its seven crew members.",
+      "answer": "Based on the retrieved NASA documents, here is an overview of the three missions covered in the archive:\n\n1. Apollo 11:\n- Apollo 11 was the first manned lunar landing mission, with detailed flight plans outlining activities such as spacecraft maneuvers, lunar module (LM) ingress and egress, extravehicular activities (EVA), sample collection, and surface observations. The flight plan includes precise timings for tasks like IMU realignment, optics stowage, and LM hatch operations around GET (Ground Elapsed Time) 81:00 to 115:00 [Source 1, Source 3, Source 4, Source 5].\n- The mission also involved post-mission recovery and quarantine procedures for lunar samples and crew. Samples and film were transported to Johnston Island and Hickam Air Force Base, then to Houston. The command module was decontaminated, and the crew was placed in a Mobile Quarantine Facility (MQF) before transfer to the Lunar Receiving Laboratory [Source 2].\n- The flight plan documents show detailed surface activities including sample collection, deployment of scientific experiments (EASEP), photography, and rest periods for the astronauts on the lunar surface [Source 3, Source 5].\n\n2. Apollo 13:\n- The retrieved documents do not contain specific information about Apollo 13.\n\n3. Challenger (STS-51L):\n- The retrieved documents do not contain specific information about the Challenger (STS-51L) mission.\n\nSummary:\nThe archive provides extensive details on Apollo 11's flight plan, lunar surface operations, and post-mission quarantine and sample handling procedures. However, it does not include information on Apollo 13 or the Challenger mission [Source 1, Source 2, Source 3, Source 4, Source 5].",
+      "sources": [
+        "apollo_11/Apollo_11_Flight_Plan_HSK_textract_full_text#138",
+        "apollo_11/NASA_NTRS_Archive_19710015566_textract_full_text#492",
+        "apollo_11/Apollo_11_Flight_Plan_HSK_textract_full_text#172",
+        "apollo_11/Apollo_11_Flight_Plan_HSK_textract_full_text#124",
+        "apollo_11/Apollo_11_Flight_Plan_HSK_textract_full_text#170"
+      ],
+      "scores": {
+        "response_relevancy": 0.393,
+        "faithfulness": 0.9333,
+        "bleu_score": 0.0239,
+        "rouge_score": 0.0676
+      }
+    }
+  ]
+}
